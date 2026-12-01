@@ -1,4 +1,4 @@
-# REPAKINET - React JS
+# QuotaPick
 
 Aplikasi rekomendasi paket kuota internet menggunakan metode TOPSIS, dibangun dengan React JS, Vite, dan Bootstrap.
 
