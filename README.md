@@ -12,6 +12,10 @@ Aplikasi rekomendasi paket kuota internet menggunakan metode TOPSIS, dibangun de
 - Perhitungan TOPSIS dan ranking rekomendasi.
 - Konfirmasi sebelum menghapus paket.
 
+<img width="1900" height="1066" alt="image" src="https://github.com/user-attachments/assets/2d5d9118-5f37-4739-99a7-b64219a7fba2" />
+
+<img width="1891" height="1076" alt="image" src="https://github.com/user-attachments/assets/015a8fb1-42ff-4190-a12c-a2428ac57cd1" />
+
 ## Kriteria TOPSIS
 
 | Kriteria | Jenis | Bobot |
